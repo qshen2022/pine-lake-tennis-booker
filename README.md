@@ -24,7 +24,7 @@ Automatically books tennis courts at [Pine Lake Club](https://www.pinelake.cacte
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pine-lake-tennis-booker.git
+git clone https://github.com/qshen2022/pine-lake-tennis-booker.git
 cd pine-lake-tennis-booker
 ./install.sh
 ```
@@ -32,7 +32,7 @@ cd pine-lake-tennis-booker
 ### Windows
 
 ```
-git clone https://github.com/YOUR_USERNAME/pine-lake-tennis-booker.git
+git clone https://github.com/qshen2022/pine-lake-tennis-booker.git
 cd pine-lake-tennis-booker
 install.bat
 ```
